@@ -1,5 +1,7 @@
 # SwiftLogger
 
+[English](README.md) | [中文](README_CN.md)
+
 A lightweight, production-safe logging framework for iOS/macOS.
 
 ## Features
